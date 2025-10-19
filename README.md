@@ -1,7 +1,7 @@
-# **FileCabinet Task**
+# **Horus Test Task**
 
-**ENG version of the Task:**
-Below is a task asking you to analyze the code below and independently implement the `findFolderByName`, `findFoldersBySize`, and `count` methods in the `FileCabinet` class, preferably avoiding code duplication and placing all logic in the `FileCabinet` class. Please take into account the `MultiFolder` interface in your analysis and implementation!
+**ENG version of the Task:** <br>
+<i>"Below is a task asking you to analyze the code below and independently implement the `findFolderByName`, `findFoldersBySize`, and `count` methods in the `FileCabinet` class, preferably avoiding code duplication and placing all logic in the `FileCabinet` class. Please take into account the `MultiFolder` interface in your analysis and implementation!" </i>
 
 ```java
 interface Cabinet {
